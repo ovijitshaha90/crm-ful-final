@@ -1,0 +1,464 @@
+# Alapon CRM - Git Ignore File
+
+# ============================================
+# Archives and Compressed Files
+# ============================================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.bz2
+*.gz
+*.xz
+
+# ============================================
+# Python Backend
+# ============================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# PyCharm
+.idea/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ============================================
+# Node.js / Vue.js Frontend
+# ============================================
+
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Production build
+dist/
+build/
+
+# Testing
+coverage/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Lock files (optional - uncomment if you want to ignore)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# ============================================
+# Environment and Configuration Files
+# ============================================
+
+# Environment variables (IMPORTANT - contains sensitive data!)
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*.local
+*.env
+backend/.env
+frontend/.env
+
+# Configuration files with sensitive data
+config/secrets.yml
+config/database.yml
+config/credentials.yml.enc
+
+# ============================================
+# Database Files
+# ============================================
+
+# Database data directory
+db/lv_db/
+db/mysql/
+db/performance_schema/
+db/sys/
+
+# MariaDB/MySQL files
+*.frm
+*.ibd
+*.MAD
+*.MAI
+*.MYD
+*.MYI
+aria_log*
+ib_buffer_pool
+ib_logfile*
+ibdata*
+undo*
+mariadb_upgrade_info
+multi-master.info
+*.opt
+
+# Database dumps (keep the initial schema, ignore others)
+# db/gbcrm.sql  # Keep this one
+db/*backup*.sql
+db/*dump*.sql
+backup*.sql
+dump*.sql
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# Docker
+# ============================================
+
+# Docker volumes
+docker-volumes/
+
+# ============================================
+# IDE and Editor Files
+# ============================================
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs (PyCharm, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# ============================================
+# Operating System Files
+# ============================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# Backup Files
+# ============================================
+
+# Backup directories
+backups/
+backup/
+*.backup
+*.bak
+*.old
+*.orig
+
+# SQL backups
+backup_*.sql
+*_backup_*.sql
+*.sql.gz
+
+# ============================================
+# Log Files
+# ============================================
+
+# Application logs
+logs/
+*.log
+log/
+*.log.*
+
+# NPM/Yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python logs
+*.log
+
+# ============================================
+# Temporary Files
+# ============================================
+
+# General temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Cache directories
+.cache/
+cache/
+
+# ============================================
+# Documentation (Optional)
+# ============================================
+
+# Uncomment if you want to ignore generated docs
+# docs/_build/
+# docs/.doctrees/
+
+# ============================================
+# Excel and Office Files (Optional)
+# ============================================
+
+# Uncomment if you don't want to track Excel files
+# *.xls
+# *.xlsx
+# *.xlsm
+# *.docx
+# *.doc
+# *.pptx
+
+# Keep the project's reference files
+!National Alapon/*.xls
+!National Alapon/*.xlsx
+!Rohingya Alapon/*.xlsx
+
+# ============================================
+# Images (Optional)
+# ============================================
+
+# Uncomment if you don't want to track all images
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
+# *.svg
+# *.ico
+
+# Keep the logo
+!Alapon Logo Design*.png
+!front/src/assets/logo.png
+!front/public/favicon.ico
+
+# ============================================
+# Test and Development Files
+# ============================================
+
+# Testing
+test-results/
+coverage/
+.nyc_output/
+
+# Development files
+sandbox/
+playground/
+scratch/
+
+# ============================================
+# Security Files
+# ============================================
+
+# SSH keys
+*.pem
+*.key
+*.cert
+*.crt
+id_rsa
+id_rsa.pub
+
+# Certificates
+*.p12
+*.pfx
+
+# ============================================
+# Project Specific
+# ============================================
+
+# Docker persistent data (if you want to ignore)
+# db/
+
+# Build artifacts
+*.pyc
+*.pyo
+*.pyd
+
+# Deployment scripts (optional - uncomment if you don't want to track)
+# deploy.sh
+# deploy_*.sh
+
+# Local environment scripts
+local_*.sh
+test_*.sh
+
+# ============================================
+# Keep These Files (Override)
+# ============================================
+
+# Keep README and documentation
+!README.md
+!DOCUMENTATION.md
+!CALL_CENTER_WORKFLOW.md
+!CRM_STRATEGY_GUIDE.md
+!DEPLOYMENT_GUIDE.md
+!QUICK_DEPLOYMENT.md
+!DEPLOYMENT_CHECKLIST.md
+
+# Keep requirements and package files
+!requirements.txt
+!package.json
+!pnpm-lock.yaml
+
+# Keep docker files
+!Dockerfile
+!docker-compose.yml
+!dockerfiles/
+
+# Keep nginx config
+!nginx/nginx.conf
+
+# Keep initial database schema
+!db/gbcrm.sql
+
+# ============================================
+# Notes
+# ============================================
+
+# This .gitignore is configured for the Alapon CRM project
+# Adjust as needed for your specific requirements
+# 
+# IMPORTANT: Never commit:
+# - .env files (contain secrets)
+# - database data directories
+# - backup files
+# - node_modules
+# - __pycache__
+# - sensitive credentials
+
+# Last updated: November 2025
+

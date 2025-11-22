@@ -1,0 +1,6 @@
+[mariadb-client]
+port=3306
+socket=/run/mariadb/mariadb.sock
+user=healthcheck
+password=jk{OxhQ;qX3a]iDO7hV*dDAsLWp^-L1>
+
